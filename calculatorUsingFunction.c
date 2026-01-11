@@ -68,5 +68,6 @@ int main(){
     else if(idx==5) mod(num1,num2);
     
     }
+    return 0;
 
 }
